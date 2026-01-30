@@ -24,7 +24,7 @@
   "dependencies": {
     "csv-parser": "^3.0.0",
     "csv-writer": "^1.6.0",
-    "fast-xml-parser": "^4.5.0",
+    "fast-xml-parser": "^5.3.4",
     "jsdom": "^25.0.1",
     "p-limit": "^6.1.0",
     "url-parse": "^1.5.10"
